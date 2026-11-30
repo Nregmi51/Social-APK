@@ -1,0 +1,6 @@
+{
+  "name": "Soc12 Study",
+  "description": "Offline-ready Android and web study dashboard for Class 12 Social Studies and Life Skill Education, automatically synced with GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
