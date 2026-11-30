@@ -1,0 +1,12 @@
+{
+  "appId": "com.soc12.study",
+  "appName": "Soc12 Study",
+  "webDir": "dist",
+  "backgroundColor": "#FDF6E7",
+  "android": {
+    "backgroundColor": "#FDF6E7"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
